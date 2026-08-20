@@ -1,6 +1,6 @@
 # Dr. Levi Druin
 
-Head of School at [Pardes Day School](https://pardesdayschool.org) in Miami Beach. I build the systems that run it.
+Principal of [Pardes Day School](https://pardesdayschool.org) in Miami Beach. I build the systems that run it.
 
 Most of what I make involves real students and real families, so it lives in private repos. The finished tools live on the open web:
 
