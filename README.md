@@ -9,6 +9,14 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 - [levidruin.com](https://levidruin.com): all 85 works, with pictures
 - [LinkedIn](https://www.linkedin.com/in/levi-druin/)
 
+## Latest
+
+- [Absence Alerts](https://levidruin.com/work/absence-alerts/). Same-morning absence alerts to families, free for any program to copy. (Nov 2026)
+- [Secret Maccabee](https://levidruin.com/work/secret-maccabee/). Staff fill in a wish list, then a draw gives each one a colleague to buy a gift for. (Nov 2026)
+- [Preschool Clock](https://levidruin.com/work/preschool-clock/). Parents clock children in and out on a tablet, and the director gets a weekly bill. (Nov 2026)
+- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A reading station that hears a child read Hebrew and marks every letter and vowel. (Nov 2026)
+- [Pardes Run](https://levidruin.com/work/pardes-run/). A 3D orchard runner where kids learn Chumash words by running through the right lane. (Nov 2026)
+
 ## School systems (30)
 
 ### Records and the school day
