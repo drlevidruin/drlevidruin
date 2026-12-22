@@ -15,9 +15,9 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 - [Email Chat](https://levidruin.com/work/email-chat/). A Gmail inbox shown as chats, with one conversation for each person or company. (Nov 2026)
 - [Secret Maccabee](https://levidruin.com/work/secret-maccabee/). Staff fill in a wish list, then a draw gives each one a colleague to buy a gift for. (Nov 2026)
 - [Preschool Clock](https://levidruin.com/work/preschool-clock/). Parents clock children in and out on a tablet, and the director gets a weekly bill. (Nov 2026)
-- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A reading station that hears a child read Hebrew and marks every letter and vowel. (Nov 2026)
+- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A prototype that listens to Hebrew reading and marks every letter and vowel. (Nov 2026)
 
-## School systems (28)
+## School systems (29)
 
 ### Records and the school day
 
@@ -36,7 +36,7 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 - [Business Office Hub](https://levidruin.com/work/business-office-hub/). One workspace for the business office: payroll, budget, tuition and time off.
 - [Budget and supplies](https://levidruin.com/work/budget-hub/). A front-office dashboard for logging spending, tracking the budget and watching supplies.
 - [Secret Maccabee](https://levidruin.com/work/secret-maccabee/). Staff fill in a wish list, then a draw gives each one a colleague to buy a gift for.
-- [Weekly newsletter](https://levidruin.com/work/newsletter-submissions/). Teachers send items in a form, and the weekly newsletter builds itself for web and print.
+- [Weekly newsletter](https://levidruin.com/work/newsletter-submissions/). Teachers send items in a form, and the office lays out the weekly newsletter.
 
 ### Admissions, forms and money
 
@@ -62,6 +62,10 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 - [Late arrivals and pickups](https://levidruin.com/work/late-arrival-fees/). An iPad form logs late arrivals and pickups, works out the fee and emails the parent.
 - [Principal reports](https://levidruin.com/work/principal-reports/). Turns teacher ratings into color reports for each student and emails them to parents.
 
+### More systems
+
+- [Shabbos gate](https://levidruin.com/work/shabbos-gate/). Holds every automated message during Shabbos and Yom Tov.
+
 ## More work
 
 <details>
@@ -72,7 +76,7 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 - [Picture day portal](https://levidruin.com/work/picture-day-portal/). Each family sees its own children's picture-day photos and pays for the ones it wants.
 - [Calendar booklet 5787](https://levidruin.com/work/calendar-booklet/). A printed calendar booklet for the year, with class pages, birthdays and sponsor ads.
 - [pardesdayschool.org](https://levidruin.com/work/pardes-website/). The school's public website: programs, admissions, parent resources and newsletters.
-- [Sukkos magazine](https://levidruin.com/work/sukkos-magazine/). A Sukkos magazine of every grade's work, collected online and printed for families.
+- [Sukkos newsletter](https://levidruin.com/work/sukkos-magazine/). Kindergarten to 5th grade Sukkos newsletter, built from teacher interviews and printed.
 - [Scholarship fund website](https://levidruin.com/work/scholarship-fund-website/). The public website for the school's scholarship fund, where supporters can give.
 - [Memory book](https://levidruin.com/work/memory-book/). Teachers write a note and a funny line for each child, and the entries print as a book.
 - [Hebrew names and birthdays](https://levidruin.com/work/hebrew-names-form/). Parents enter each child's Hebrew name and birthday, with an on-screen Hebrew keyboard.
@@ -85,15 +89,14 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 </details>
 
 <details>
-<summary><b>Teaching (11)</b></summary>
+<summary><b>Teaching (10)</b></summary>
 
 - [Kriah Hotline](https://levidruin.com/work/kriah-hotline/). Children call in at night and read aloud; teachers have the recordings by morning.
-- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A reading station that hears a child read Hebrew and marks every letter and vowel.
-- [Kriah Check](https://levidruin.com/work/kriah-check/). A five-minute reading check that shows which Kriah skills a child has and what comes next.
-- [JSAT 3 and 5 diagnostics](https://levidruin.com/work/jsat-diagnostics/). Chumash skills quizzes for third to fifth grade, with a mastery view for teachers.
+- [Kriah Check](https://levidruin.com/work/kriah-check/). A five-minute check of which Hebrew reading skills a child has and what comes next.
+- [JSAT 3 and 5 diagnostics](https://levidruin.com/work/jsat-diagnostics/). Chumash skills quizzes for third and fourth grade, with a mastery view for teachers.
 - [Math checks](https://levidruin.com/work/math-checks/). A short math check for upper elementary that shows teachers where to start the year.
 - [Lashon HaTorah Check](https://levidruin.com/work/lashon-hatorah-check/). Students quiz on a unit or book, and teachers see which Hebrew skills each one has.
-- [Workbooks and worksheets](https://levidruin.com/work/workbooks-and-worksheets/). Workbooks, worksheets and wall charts, from first grade to middle school.
+- [Workbooks and worksheets](https://levidruin.com/work/workbooks-and-worksheets/). Workbooks, worksheets and wall charts, from Kindergarten to middle school.
 - [Math tracker and book finder](https://levidruin.com/work/math-tracker/). Teachers mark which math skills each child has mastered, and a finder shows the book page.
 - [Middle school shul lessons 1 to 4](https://levidruin.com/work/shul-lessons/). Four middle school lessons on how a shul runs, with slides, sheets and a field journal.
 - [Kindergarten davening slideshow](https://levidruin.com/work/kindergarten-davening-slideshow/). The morning tefillos on the classroom board, one picture-led slide at a time.
@@ -106,10 +109,10 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 
 - [WhatsApp staff assistant](https://levidruin.com/work/whatsapp-staff-bot/). Staff ask for time off, request supplies and report repairs in one WhatsApp chat.
 - [Morning briefing](https://levidruin.com/work/morning-briefing/). An AI agent reads the school inbox each morning and drafts the replies.
-- [Shabbos gate](https://levidruin.com/work/shabbos-gate/). Holds every automated message during Shabbos and Yom Tov.
 - [WhatsApp capture agent](https://levidruin.com/work/whatsapp-capture-agent/). Forward anything to an AI agent on WhatsApp, and it saves it and lists the action items.
 - [Friday summary of the school week](https://levidruin.com/work/friday-summary/). Each Friday an AI agent reviews the week's email: commitments kept, threads still open.
 - [Newsletter sync](https://levidruin.com/work/newsletter-sync/). Finds each new newsletter in Canva and posts it to the school website automatically.
+- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A prototype that listens to Hebrew reading and marks every letter and vowel.
 
 </details>
 
