@@ -138,6 +138,11 @@ def build(site):
             raise Bail(f"the {c} page has no works")
         by_cat[c] = cards
 
+    # wording that replaces the site's one-line summary on this page
+    own = dict(read_tsv("summaries.tsv"))
+    for w in home + [w for cards in by_cat.values() for w in cards]:
+        w["summary"] = own.get(w["slug"], w["summary"])
+
     # all site works, in the site's order (the home page lists every work)
     allw = {}
     for w in home:

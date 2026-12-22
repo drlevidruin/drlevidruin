@@ -6,7 +6,7 @@ Principal of [Pardes Day School](https://pardesdayschool.org) in Miami Beach. I 
 
 Most of my work runs inside the school day, so the code lives in private repos. This page shows what it does.
 
-- [levidruin.com](https://levidruin.com): all {{WORKS_COUNT}} works, with pictures
+- [levidruin.com](https://levidruin.com): my work, with pictures
 - [LinkedIn](https://www.linkedin.com/in/levi-druin/)
 
 {{LATEST}}
@@ -17,13 +17,12 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 
 ## Background
 
-I have worked in Jewish schools since 2012: teaching, running student life, training staff, and keeping the technology working. I joined Pardes Day School in 2022 as Judaic Studies Principal and became Principal of its elementary school in 2023, working under our Head of School. That year I founded the school's middle school. Pardes has more than 220 students, preschool through 8th grade, on two campuses and more than 50 staff.
+I have worked in Jewish schools since 2012: teaching, running student life, training staff, and keeping the technology working. I became principal of Pardes Day School in 2022, working under our Head of School, and founded its middle school in 2023. Pardes has more than 200 students, preschool through 7th grade, on two campuses and more than 50 staff.
 
-A friend coded my first principal report, and I have been building ever since: first in Google Apps Script with ChatGPT and Gemini, and since January 2026 with Claude. I build for the problems I handle every day as principal, and the people who use the tools are the people I work with. I also build for other schools, now as School Systems: more than six other schools use systems I built, including a preschool in Chicago that set up my starter kit on its own.
+A friend coded my first principal report, and I have been building ever since: first in Google Apps Script with ChatGPT and Gemini, and since January 2026 with Claude. I build for the problems I handle every day as principal, and the people who use the tools are the people I work with. Several other schools use systems I built, including a preschool in another city, and that work is now School Systems.
 
-- 2023 to now: Principal, Pardes Day School, Miami Beach; head of the Judaic and Math departments.
-- 2022 to 2023: Judaic Studies Principal, Pardes Day School, Miami Beach.
-- 2019 to 2022: Teaching, technology and staff training at LEC in Miami, a day school of 1,670 students. When COVID closed the school in March 2020, I wrote the staff training curriculum for online teaching and trained hundreds of teachers and staff, in person and virtually, through the move to remote learning.
+- 2022 to now: Principal, Pardes Day School, Miami Beach; head of the Judaic and Math departments.
+- 2019 to 2022: Teaching, technology and staff training at LEC in Miami, a day school of more than 1,500 students. When COVID closed the school in March 2020, I wrote the staff training curriculum for online teaching and trained hundreds of teachers and staff, in person and virtually, through the move to remote learning.
 - 2016 to 2019: Educator, director of student motivation and culture, and assistant director of marketing and communications at CMCH in Atlanta. I helped run the school's 2019 Charidy campaign, which passed its $120,000 bonus round. Outside school I ran the Sandy Springs chapter of a worldwide teen leadership network.
 - 2012 to 2016: I founded Shviin Chavivin (2012) and ran Routes (2015), two learning programs for seventh graders at Oholei Torah in Crown Heights. Activities director at Yeshiva College in Melbourne, Australia (2013 to 2014). Program director at Darchai Menachem in Brooklyn (2015).
 
@@ -53,6 +52,6 @@ A friend coded my first principal report, and I have been building ever since: f
 
 ## How I build
 
-I decide what each tool has to do and what counts as finished. AI writes the code, and a second AI from another company checks it. Tests and demos use made-up students, families and staff. Letters and school-wide emails to parents wait for my approval, and the last working version stays one step away.
+I decide what each tool has to do and what counts as finished. AI writes the code, and a second AI checks it. Tests and demos use made-up students, families and staff. Letters and school-wide emails to parents wait for my approval, and the last working version stays one step away.
 
 Built with Claude and ChatGPT, between carpool and candle lighting.
