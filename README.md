@@ -11,11 +11,11 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 
 ## Latest
 
+- [Old Portal+, new second screen](https://levidruin.com/work/old-portal-new-second-screen/). An old desk smart display, now a Mac's second screen, speaker and webcam. (Dec 2026)
+- [Just in Case kit](https://levidruin.com/work/just-in-case-kit/). A free binder kit so someone else can keep your life and your work going. (Dec 2026)
 - [Absence alerts](https://levidruin.com/work/absence-alerts/). Same-morning absence alerts to families, free for any program to copy. (Nov 2026)
 - [Email Chat](https://levidruin.com/work/email-chat/). A Gmail inbox shown as chats, with one conversation for each person or company. (Nov 2026)
 - [Secret Maccabee](https://levidruin.com/work/secret-maccabee/). Staff fill in a wish list, then a draw gives each one a colleague to buy a gift for. (Nov 2026)
-- [Preschool Clock](https://levidruin.com/work/preschool-clock/). Parents clock children in and out on a tablet, and the director gets a weekly bill. (Nov 2026)
-- [Kriah Listener](https://levidruin.com/work/kriah-listener/). A prototype that listens to Hebrew reading and marks every letter and vowel. (Nov 2026)
 
 ## School systems (29)
 
@@ -128,10 +128,12 @@ Most of my work runs inside the school day, so the code lives in private repos. 
 </details>
 
 <details>
-<summary><b>Personal (4)</b></summary>
+<summary><b>Personal (6)</b></summary>
 
 - [Email Chat](https://levidruin.com/work/email-chat/). A Gmail inbox shown as chats, with one conversation for each person or company.
 - [Can I Return It](https://levidruin.com/work/can-i-return-it/). A service that tells an AI agent whether an item can still be returned, and by when.
+- [Old Portal+, new second screen](https://levidruin.com/work/old-portal-new-second-screen/). An old desk smart display, now a Mac's second screen, speaker and webcam.
+- [Just in Case kit](https://levidruin.com/work/just-in-case-kit/). A free binder kit so someone else can keep your life and your work going.
 - [Wedding photo and video collection](https://levidruin.com/work/wedding-collection/). Guests upload wedding photos and videos from their phones to one shared album.
 - [Did the world end today?](https://didtheworldendtoday.com). A live page of the day's near misses, archived every day.
 
