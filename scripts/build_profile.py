@@ -64,7 +64,7 @@ def clean(s):
 
 
 CARD = re.compile(r'<li class="card"[^>]*?data-id="([^"]+)"')
-TITLE = re.compile(r'<h2 class="title"><a class="stretch" href="/work/([^/"]+)/">(.*?)</a></h2>', re.S)
+TITLE = re.compile(r'<h[23] class="title"><a class="stretch" href="/work/([^/"]+)/">(.*?)</a></h[23]>', re.S)
 SUMMARY = re.compile(r'<p class="summary">(.*?)</p>', re.S)
 META = re.compile(r'<p class="meta">(.*?)</p>', re.S)
 
